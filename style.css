@@ -10,10 +10,18 @@ body {
   min-height: 100%;
 }
 
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/IBMPlexMono-Regular.woff2") format("woff2");
+}
+
 body {
   background: #131722;
   color: #d1d4dc;
-  font-family: "Lucida Console", "Courier New", monospace;
+  font-family: "IBM Plex Mono", "Lucida Console", "DejaVu Sans Mono", monospace;
   letter-spacing: 0.06em;
 }
 
